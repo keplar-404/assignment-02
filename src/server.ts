@@ -12,5 +12,5 @@ start().catch((err) => {
   process.exit(1);
 });
 
-// Vercel runs the exported app as a serverless function
+
 export default app;
