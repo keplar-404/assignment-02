@@ -4,7 +4,7 @@ Backend for an event and ticket booking platform. Organizers create events, and 
 
 **Stack:** Node.js 22+, TypeScript (strict), Express 5, PostgreSQL via native `pg` (raw parameterized SQL, no ORM), bcrypt, jsonwebtoken. Input validation is plain TypeScript (no validation library).
 
-- **Live URL:** https://assignment-02-keplar404s-projects.vercel.app
+- **Live URL:** https://assignment-02-nine.vercel.app
 - **Interview video:** https://drive.google.com/file/d/15Cieupbwk7PQc3EErgHRkNHezwhDL-L4/view?usp=sharing
 
 ## Setup
